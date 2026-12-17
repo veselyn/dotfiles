@@ -13,12 +13,12 @@ in {
       settings =
         lib.genAttrs' ["pve01" "pve02" "pve03"] (node:
           lib.nameValuePair "Host ${node}" {
-            hostname = "${node}.homelab.veselabs.com";
+            hostname = "${node}.home.veselabs.com";
             user = "root";
           })
         // lib.genAttrs' ["master01" "master02" "master03"] (node:
           lib.nameValuePair "Host ${node}" {
-            hostname = "${node}.kubernetes.homelab.veselabs.com";
+            hostname = "${node}.k8s.home.veselabs.com";
             user = "debian";
           });
     };
